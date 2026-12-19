@@ -17,6 +17,16 @@ To identify similar protein sequences using NCBI BLASTp and interpret the signif
 The search results were evaluated using query coverage, percentage identity, E-value and bit score.
 
 Detailed algorithm settings should be referred to in the original NCBI BLAST report.
+## How to Run
+
+1. Open the NCBI BLAST website.
+2. Select BLASTp.
+3. Open `query/magainin2.fasta`.
+4. Copy the FASTA sequence into the BLASTp query box.
+5. Select the NCBI nr protein database.
+6. Run the BLASTp search.
+7. Review the results using query coverage, percentage identity, E-value and bit score.
+8. Compare the results with `query/annotation/annotation_table.csv`.
 
 ## 4. Results
 The BLASTp search identified multiple matching database records.
