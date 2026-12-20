@@ -10,7 +10,7 @@ BLAST_FILE = Path("blast_results.csv")
 
 RESULTS_DIR = Path("results")
 ANNOTATION_FILE = Path(
-    "query/annotation/annotation_table.csv"
+    "results/annotation_table.csv"
 )
 
 TOP_HITS = 10
@@ -71,8 +71,8 @@ def process_blast():
 
             try:
                 accession = row[1]
-                coverage = float(row[2])
-                identity = float(row[12])
+               identity = float(row[2])
+coverage = float(row[12])
                 evalue = float(row[10])
                 bitscore = float(row[11])
 
